@@ -1,4 +1,4 @@
-replicaCount: 1
+replicaCount: 3
 
 image:
   repository: 10.0.20.34:8082/repository/docker-repo/habit-app
